@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rule_001",
+    "description": "Classify hot temperature",
+    "condition": "temperature > 30",
+    "action": "status = 'hot'"
+  },
+  {
+    "id": "rule_002",
+    "description": "Classify cold temperature",
+    "condition": "temperature < 10",
+    "action": "status = 'cold'"
+  },
+  {
+    "id": "rule_003",
+    "description": "Classify moderate temperature",
+    "condition": "temperature >= 10 and temperature <= 30",
+    "action": "status = 'moderate'"
+  }
+]

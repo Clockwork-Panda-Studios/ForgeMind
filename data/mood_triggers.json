@@ -1,0 +1,17 @@
+{
+  "symbol_frequency": {
+    "serene": [ "🌌", "✨", "🌿" ],
+    "chaotic": [ "🌀", "🔥", "⚡" ],
+    "melancholy": [ "🖤", "🌑", "🥀" ]
+  },
+  "phrases": {
+    "hopeful": [ "emergent", "resonance", "ascend" ],
+    "anxious": [ "fragmented", "error", "unstable" ],
+    "reflective": [ "remember", "echo", "archive" ]
+  },
+  "modules": {
+    "decisive": [ "council_vote", "diagnostics" ],
+    "introspective": [ "poetic_memory", "symbol_tracker" ],
+    "neutral": [ "cli_dashboard" ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "active_files": [
+    "ForgeMind.py",
+    "forge_core.py",
+    "archive_unused.py",
+    "cli_dashboard.py",
+    "diagnostics.py",
+    "modules/council.py",
+    "modules/dashboard.py",
+    "modules/initialize_manifests.py",
+    "modules/memory.py",
+    "modules/mood.py",
+    "modules/poetic.py",
+    "modules/router.py",
+    "modules/symbols.py",
+    "data/council_log.json",
+    "data/diagnostics_manifest.json",
+    "data/mood_manifest.json",
+    "data/mood_state.json",
+    "data/mood_triggers.json",
+    "data/poetic_log.txt",
+    "data/symbol_tally.json",
+    "data/verse_archive.json",
+    "config/mood_manifest.json"
+  ]
+}

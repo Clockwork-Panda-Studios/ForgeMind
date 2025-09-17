@@ -1,0 +1,93 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>ed64f080-a284-4e29-b01f-449393d8d1ee</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>lore_archive\launch_forgemind.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>ForgeMind</Name>
+    <RootNamespace>ForgeMind</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="archive_unused.py" />
+    <Compile Include="cli_dashboard.py" />
+    <Compile Include="lore_archive\council_log.py" />
+    <Compile Include="modules\dashboard.py" />
+    <Compile Include="diagnostics.py" />
+    <Compile Include="forge_core.py" />
+    <Compile Include="ForgeMind.py" />
+    <Compile Include="lore_archive\dashboard_council.py" />
+    <Compile Include="lore_archive\fm_boot.py" />
+    <Compile Include="lore_archive\fm_core.py" />
+    <Compile Include="lore_archive\fm_council.py" />
+    <Compile Include="lore_archive\fm_dashboard.py" />
+    <Compile Include="lore_archive\fm_engine.py" />
+    <Compile Include="lore_archive\fm_heartbeat.py" />
+    <Compile Include="lore_archive\fm_ingest.py" />
+    <Compile Include="lore_archive\fm_interface.py" />
+    <Compile Include="lore_archive\fm_logger.py" />
+    <Compile Include="lore_archive\fm_monitor.py" />
+    <Compile Include="lore_archive\fm_mood.py" />
+    <Compile Include="lore_archive\fm_poet.py" />
+    <Compile Include="lore_archive\fm_rules.py" />
+    <Compile Include="lore_archive\launch_forgemind.py" />
+    <Compile Include="lore_archive\manifest_updater.py" />
+    <Compile Include="modules\council.py" />
+    <Compile Include="modules\initialize_manifests.py" />
+    <Compile Include="modules\memory.py" />
+    <Compile Include="modules\mood.py" />
+    <Compile Include="modules\router.py" />
+    <Compile Include="modules\poetic.py" />
+    <Compile Include="modules\symbols.py" />
+    <Compile Include="modules\__init__.py" />
+    <Compile Include="lore_archive\README_updater.py" />
+    <Compile Include="lore_archive\verse_archiver.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="config\mood_manifest.json" />
+    <Content Include="current_build.json" />
+    <Content Include="data\council_log.json" />
+    <Content Include="lore_archive\current_state.json" />
+    <Content Include="data\diagnostics_manifest.json" />
+    <Content Include="data\mood_state.json" />
+    <Content Include="data\mood_triggers.json" />
+    <Content Include="data\poetic_log.txt" />
+    <Content Include="lore_archive\fm_rules.json" />
+    <Content Include="data\mood_manifest.json" />
+    <Content Include="lore_archive\node_config\apollo.json" />
+    <Content Include="lore_archive\pantheon.json" />
+    <Content Include="README.md" />
+    <Content Include="lore_archive\symbol_patterns.json" />
+    <Content Include="data\symbol_tally.json" />
+    <Content Include="data\verse_archive.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="lore_archive\" />
+    <Folder Include="modules\" />
+    <Folder Include="data\" />
+    <Folder Include="config\" />
+    <Folder Include="tests\" />
+    <Folder Include="lore_archive\node_config\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
