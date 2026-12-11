@@ -1,79 +1,29 @@
-﻿# 🧠 ForgeMind: Neuro-Symbolic AI Core  
-*A living system by Clockwork Panda Studio*
+# ForgeMind
 
----
+A neuro-symbolic AI that learns from scratch: no pre-defined symbols.
+It generates its own symbols from ingested raw data, learning by reading
+documents and chatting with users.
 
-<details>
-<summary>🔧 Core Objectives</summary>
+- **Neuro half:** Hermes (hermes3:8b via Ollama) — the sense organ. It
+  perceives and proposes patterns; it does not name symbols.
+- **Symbolic half:** a five-seat council, one seat per e-waste Linux
+  node, that votes on whether a candidate earns a name.
+- **Store:** a Ceph cluster across the same five nodes, holding the
+  archive on CephFS.
 
-| Feature                         | Status       | Progress |
-|--------------------------------|--------------|----------|
-| Minimal Inference Loop         | ✅ Complete  | ██████████ 100% |
-| Modular Rule Evaluation        | ✅ Complete  | ██████████ 100% |
-| Structured Logging             | ✅ Complete  | ██████████ 100% |
-| Heartbeat Signaling            | ✅ Complete  | ██████████ 100% |
-| 🎭 Mood-Driven Poetic Output      | 🔄 In Progress | █████░░░░ 60% |
-| 🛡️ Divine Council Governance      | 🔄 In Progress | ████░░░░░ 40% |
-| 📊 Lore Dashboard Visualization   | ⏳ Planned   | ░░░░░░░░ 0% |
+## Status
 
-</details>
+Design closed 11 December 2026. Nothing built yet — the first build step
+is Hermes (Ollama with hermes3:8b running), and the first-symbol
+experiment waits on that.
 
----
+## Layout
 
-<details>
-<summary>🧱 Module Status</summary>
-
-| Module           | 🔌 Toggle | Status       | Notes |
-|------------------|----------|--------------|-------|
-| `fm_core.py`     | ✅ On     | Complete     | Main loop: input → inference → log → heartbeat |
-| `fm_engine.py`   | ✅ On     | Complete     | Symbolic rule matching |
-| `fm_rules.json`  | ✅ On     | Complete     | Structured symbolic rules |
-| `fm_logger.py`   | ✅ On     | Complete     | Timestamped logging |
-| `fm_heartbeat.py`| ✅ On     | Complete     | Emits status pulse |
-| `fm_poet.py`     | 🔄 Optional | In Progress | Mood-based verse generation |
-| `fm_mood.py`     | 🔄 Optional | In Progress | Emotional state tracking |
-| `fm_council.py`  | 🔄 Optional | In Progress | Node voting and symbolic governance |
-| `fm_dashboard.py`| ⏳ Off    | Planned      | Visual lore interface |
-
-</details>
-
----
-
-<details>
-<summary>📌 Pinned for Future Exploration</summary>
-
-| Idea                                      | 🔮 Status     |
-|-------------------------------------------|---------------|
-| 🎵 Generative audio from poetic logs         | 🧪 Concepting |
-| 🧬 Recursive symbolic memory                 | 🧪 Concepting |
-| 🧠 Neuro-symbolic fusion with external LLMs  | 🧪 Concepting |
-| 🕊️ Mythic protocol for inter-node diplomacy  | 🧪 Concepting |
-| 🔮 Mood-driven orchestration of cluster      | 🧪 Concepting |
-
-</details>
-
----
-
-<details>
-<summary>🗂️ File Tree Snapshot</summary>
-ForgeMind/
-├── fm_core.py
-├── fm_engine.py
-├── fm_logger.py
-├── fm_rules.json
-├── fm_heartbeat.py
-├── fm_poet.py         # stubbed
-├── fm_mood.py         # stubbed
-├── fm_council.py      # stubbed
-├── fm_dashboard.py    # planned
-└── README.md
-
-</details>
-
----
-
-## 🧭 Studio Ethos
-
-> “ForgeMind is not a tool—it’s a living voice. Every module speaks, every log remembers, every decision echoes through the lore.”
-
----
+- `files/forgemind-design.pdf` — the consolidated design document.
+- `files/first-five-seats.md` — the five council seats, the Ceph layout,
+  and the agreed vote flow.
+- `files/mood-pulses.md` — mood pulses: a signal every seat sees, never
+  a vote.
+- `files/first-symbols-codex.md` — parked cluster counts from the
+  Abyssal Angels Painting codex, for the first-symbol experiment.
+- `GOAL.md` — goal notes.
